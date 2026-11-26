@@ -1,0 +1,14 @@
+:root {
+  font-synthesis:none;
+  text-rendering: optimizeLegibility;
+  -weblit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  min-width:320px;
+}
+
+body {
+  min-width: 320px;
+}
